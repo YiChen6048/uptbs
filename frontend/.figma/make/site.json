@@ -1,0 +1,10 @@
+{
+  "description": "Simplify travel by planning, booking, and managing journeys across buses, trains, and taxis in one centralized platform for seamless public transport access.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
